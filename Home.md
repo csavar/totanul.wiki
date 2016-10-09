@@ -1,0 +1,1 @@
+first page of totanul wiki to learn or what ever
